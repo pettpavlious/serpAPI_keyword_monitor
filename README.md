@@ -7,7 +7,7 @@ As this is a solution for modern day businesses with multiple brands, the soluti
 
 ## About use
 
-- The repo contains and .env varibale that stores the key of the API.
+- The key of the API is stored in a .env file that you create yourself, as `API_PASSWORD=<your key>`. The file is not in the repo.
 
 
 - The repo contains a json_config.csv file in which the user can add the parameters and keywords that they want to monitor when the API makes a call.
